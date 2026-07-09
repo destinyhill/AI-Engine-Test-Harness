@@ -1,0 +1,1 @@
+Generated binary inputs live here. Run the scripts in `../scripts` to create `focus_out_int8.bin`, `stem_weight_int8.bin`, `stem_bias_int32.bin`, `silu_lut_int8.bin`, scale files, and `tensor_meta.json`.

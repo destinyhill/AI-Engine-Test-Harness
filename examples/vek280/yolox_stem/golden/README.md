@@ -1,0 +1,1 @@
+Generated golden outputs live here. The expected phase-1 files are `focus_out_fp32.bin`, `stem_conv_out_int32_ref.bin`, `stem_requant_out_int8_ref.bin`, `stem_silu_out_int8_ref.bin`, and `compare_report.txt`.

@@ -1,0 +1,7 @@
+{
+  "name": "yolox_stem",
+  "description": "YOLOX-S stem fixed-shape int8 bring-up for VEK280 test harness",
+  "xsa": "vek280_test_harness.xsa",
+  "default_shape": [1, 12, 8, 8],
+  "real_shape": [1, 12, 320, 320]
+}

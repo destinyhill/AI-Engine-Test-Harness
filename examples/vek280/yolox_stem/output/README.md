@@ -1,0 +1,1 @@
+Board output files live here. `run_stem.cpp` writes `stem_silu_out_int8.bin` before comparing it with `../golden/stem_silu_out_int8_ref.bin`.
